@@ -25,7 +25,7 @@ else:
     activity = "none"
 
 
-# OUTPUTS 👇
+
 
 if activity == "lose_weight":
     print("Try these exercises:")
